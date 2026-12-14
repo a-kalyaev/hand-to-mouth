@@ -21,6 +21,11 @@
   https://github.com/liberationfonts/liberation-fonts
   Лицензия SIL Open Font License 1.1: https://openfontlicense.org
 
+Звук: записи с OpenGameArt.org (https://opengameart.org), в основном CC0 1.0: LFA, Black Lodge Games, Zane Little Music,
+supergamez2014, IgnasD, looneybits, OwlishMedia, XilliX, HaelDB, Barina, Hazmat Harry, Phani29.
+Выстрел: gunshot-sounds (OpenGameArt; в архиве указано CC BY 3.0, (c) 2009 Vincent Sevedge, https://creativecommons.org/licenses/by/3.0/).
+Звук обработан (фильтры, реверберация, склейка). Голос из громкоговорителя — системный синтез речи, обработан. Полный список: Resources/Audio/SOURCES.txt.
+
 Движок: Unity 6.
 
 ------------------------------------------------------------------------
