@@ -1,9 +1,11 @@
 РУКА В ЯЩИКЕ — прототип
 Некоммерческий проект. Сторонние материалы и их лицензии:
 
-Надзиратель (модель и текстуры): Microsoft Rocketbox Avatar Library, аватар Police_Male_03
+Надзиратель и рука игрока (модели и текстуры): Microsoft Rocketbox Avatar Library,
+аватары Police_Male_03 и Male_Adult_04
   https://github.com/microsoft/Microsoft-Rocketbox
-  Лицензия MIT (текст ниже). Изменено: приглушены надписи и полосы на форме, осветлена ткань.
+  Лицензия MIT (текст ниже). Изменено: у надзирателя приглушены надписи и полосы на форме, осветлена ткань;
+  от второго аватара используется только правая рука.
 
 Пистолет (модель и текстуры): Poly Haven, service_pistol
   https://polyhaven.com/a/service_pistol
